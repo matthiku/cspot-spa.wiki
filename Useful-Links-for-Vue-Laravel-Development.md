@@ -10,3 +10,5 @@
 - https://m.serversideup.net/api-driven-development-with-laravel-and-vuejs-c30869060bb1
 
 - https://laravel-news.com/building-vue-spa-laravel-part-3
+
+- https://regex101.com
