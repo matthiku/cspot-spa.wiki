@@ -12,3 +12,5 @@
 - https://laravel-news.com/building-vue-spa-laravel-part-3
 
 - https://regex101.com
+
+- https://vuejsdevelopers.com/2018/02/26/vue-js-reusable-transitions/
